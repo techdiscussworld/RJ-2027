@@ -565,13 +565,18 @@ label.ck input[type="checkbox"]{margin-top:3px;accent-color:var(--ac)}
       <button class="btn ghost sm" id="khBtn">Read in stillness</button>
     </div>
 
-    <div class="video">
-      <div>
-        <div style="color:var(--tx);font-weight:500">Explainer video · unlisted on YouTube</div>
-        <div class="why" style="margin:4px 0 10px">Embedded exclusively here for today. Tomorrow it opens publicly on YouTube.</div>
-        <button class="btn" id="w">I’ve watched it</button>
-      </div>
-    </div>
+<div class="video" style="padding:0;overflow:hidden">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yFye2F0FNqI?rel=0&modestbranding=1"
+    title="Today’s explainer"
+    style="width:100%;height:100%;border:0;display:block"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen></iframe>
+</div>
+<div style="margin-top:10px;text-align:center">
+  <button class="btn" id="w">I’ve watched it</button>
+</div>
     <p class="sub" id="yt" style="margin-top:10px"></p>
     <p class="sub" style="margin-top:14px"><b>Your understanding of this ayah</b> <span id="pc">0%</span></p>
     <div class="bar"><b id="pb"></b></div>
